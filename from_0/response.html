@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+        <title>main page</title>
+<style>
+.left, .right {
+  float: left;
+  width: 20%;
+}
+
+.main {
+  float: left;
+  width: 60%; 
+}
+
+/* Use a media query to add a breakpoint at 800px: */
+@media screen and (max-width: 800px) {
+  .left, .main, .right {
+    width: 100%; /* The width is 100%, when the viewport is 800px or smaller */
+  }
+}
+</style>
+    </head>
+    <body>
+<img src="img_girl.jpg" style="max-width:100%;height:auto;">
+<!--max-width_ით ვუთითებთ რომ იყოს ამ ფოტოს მაქსიმალური ზომა და არა რაიმე კონკრეტული დივის და აღარ გაიწელება-->
+
+<picture>
+  <source srcset="img_smallflower.jpg" media="(max-width: 600px)">
+  <source srcset="img_flowers.jpg" media="(max-width: 1500px)">
+  <source srcset="flowers.jpg">
+  <img src="img_smallflower.jpg" alt="Flowers">
+</picture>
+<!--კონკრეტულ ეკრანზე კონკრეტული სურათი იქნება-->
+
+<h1 style="font-size:10vw;  height: 50vh;">Hello World</h1>
+<!--
+vw ნიშნავს viewport width ეკრანის სიგანის პროცენტს
+1 vw ნიშნავს ეკრანის სიგანის 1%_ს
+თუ ბრაუზერის ეკრანი არის 1000 პიქსელის სიგანის, მაშინ 1vw იქნება 10 პიქსელი და 50vw ეკრანის სიგანის ნახევარი
+ხოლო vh არის ეკრანის სიმაღლე იგივე პრინციპით
+-->
+    </body>
+</html>
